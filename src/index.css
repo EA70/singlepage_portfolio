@@ -1,0 +1,15 @@
+@import 'tailwindcss';
+
+@layer base {
+  html {
+    color-scheme: light;
+  }
+
+  body {
+    @apply m-0 antialiased bg-stone-100 text-stone-700 max-sm:overflow-hidden;
+  }
+
+  #root {
+    @apply flex min-h-svh w-full max-w-full flex-col max-sm:h-dvh max-sm:max-h-dvh max-sm:min-h-0 max-sm:overflow-hidden;
+  }
+}
